@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jayu"
+version = "0.1.0"
+description = "Jayu v2: UI automation via OS Accessibility APIs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+windows = [
+  "pywinauto>=0.6.9",
+  "pywin32>=306",
+]
+macos = [
+  "atomacos>=3.3.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jayu*"]
